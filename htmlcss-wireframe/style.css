@@ -1,0 +1,109 @@
+/* Wireframe: lavora con l'inspector aperto, prova lì e poi riporta qui il codice
+
+
+/*RESETTARE LO STILE */
+/* METTIAMO I MARGINI A 0 E I PADDING A 0  e il box sizing a border box*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* SIMULIAMO LO SMARTPHONE SETTANDO 
+LA LARGHEZZA DEL BODY A 512px 
+e diamo un bordo generale di 1px di tipo dashed 
+e di colore grigio*/
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+    width: 512px;
+    border: 1px dashed gray;
+    text-align: center;
+}
+
+/*IMPOSTIAMO L'HEADER CON UN PADDING 
+SUPERIORE/INFERIORE DI 10PX E LATERALE 
+(DESTRA/SINISTRA) DI 20PX
+DIAMO UN BORDO DI 2PX SOLID DI COLORE NERO*/
+.header {
+    padding: 10px 20px;
+    border: 2px solid rgba(0, 0, 0, 1.0);
+}
+
+/* IMPOSTIAMO LA CLASSE CONTENT PERCHÉ ABBIA UN
+PADDING DI 20PX SOPRA/SOTTO E 40PX DESTRA/SINISTRA */
+.content {
+    padding: 20px 40px;
+}
+
+/*IMPOSTIAMO LA CLASSE CARD CON LE SEGUENTI CARATTERISTICHE:
+ALTEZZA MINIMA DI 160PX 
+MARGINE INFERIORE DI 20PX 
+UN PADDING GENERALE DI 20PX 
+UN BORDO DI 2PX SOLID DI COLORE NERO
+*/
+.card {
+    min-height: 160px;
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 2px solid black;
+}
+
+/*
+ALLA CLASSE CARD, MA SOLO PER GLI H2 
+VOGLIO UN MARGINE INFERIORE DI 4PX
+*/
+.card h2 {
+    margin-bottom: 4px;
+}
+
+/*
+PER LA CLASSE FOOTER VOGLIO: 
+UN PADDING DI 10PX SUPERIORE/INFERIORE 
+E 20PX LATERALE
+UN BORDO SUPERIORE DI 2PX SOLIDO E NERO
+*/
+.footer {
+    /*SINGOLE VOCI*/
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 20px;
+    padding-left: 20px;
+    /*SCORCIATOIA UNICA*/
+    padding: 10px 20px;
+    border-top: 2px solid rgb(0, 0, 0);
+}
+.omino {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.omino img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border: 1px solid #333;
+}
+
+.omino h2 {
+  font-size: 17px;
+}
+
+.card {
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background-color: #f44336;
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 3px 7px;
+  border-radius: 10px;
+}
